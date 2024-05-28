@@ -2,7 +2,7 @@
 * FrontEndを返す
 
 # /getAchievements
-`/getAchievements?participant-name=tanaka`
+`/getAchievements?participant_name=tanaka`
 ->
 `<div>...</div>`
 
